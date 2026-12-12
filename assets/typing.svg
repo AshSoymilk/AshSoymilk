@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 66" width="960" height="66" role="img" aria-labelledby="title">
+  <title id="title">I build tools that connect code and hardware.</title>
+  <style>
+    text { fill:#32233d; font:28px 'Cascadia Mono',Consolas,'Liberation Mono',monospace }
+    #cursor { fill:#db7711 }
+    @media (prefers-color-scheme:dark) {
+      text { fill:#fff1d7 }
+      #cursor { fill:#ffbf38 }
+    }
+    @keyframes reveal { from { width:0px } to { width:748px } }
+    @keyframes type { from { transform:translateX(-748px) } to { transform:translateX(0) } }
+    @keyframes blink { 50% {opacity:0} }
+    @media (prefers-reduced-motion:no-preference) {
+      #mask { animation:reveal 2.64s steps(45, end) both }
+      #cursor { animation:type 2.64s steps(45, end) both,blink .9s step-end 4 }
+    }
+  </style>
+  <clipPath id="line"><rect id="mask" x="94" y="0" width="748" height="66"/></clipPath>
+  <text x="94" y="42" clip-path="url(#line)" textLength="748" lengthAdjust="spacingAndGlyphs">I build tools that connect code and hardware.</text>
+  <rect id="cursor" x="848" y="17" width="16" height="32"/>
+</svg>
